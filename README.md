@@ -4,15 +4,13 @@ Public surface for **ALEXUS** — the AI layer of RAGNAROK.
 
 This is not the working tree.
 
-Operational code, MCP servers, agent prompts, n8n workflows, boot skills,
-intent execution, and local config live in a **private** repo and on the
-machine. Yggdrasil (Airtable) is the source of truth for schema, boot, and
-rules. This public repo exists so the project can be named, linked, and
-starred without dumping the stack.
+The code you can read and run is in
+[ragnarok-oss](https://github.com/ORGRGNRK/ragnarok-oss), the public release of
+the whole system. This repo is only the name and a short description.
 
 ## About
 
-**ALEXUS**, built by Chris (ORGRGNRK) in 2026, uses Claude, OpenAI, and Grok for code. **Yggdrasil** is the source of truth. This public surface omits private stack details. Licensed under **MIT**.
+**ALEXUS**, built by Chris (ORGRGNRK) in 2026, is the chat assistant inside Ragnarok's Mac app. It was built with Claude, OpenAI, and Grok. This repo is licensed under **MIT**; ragnarok-oss has its own licenses.
 
 ## Seats
 
@@ -27,24 +25,19 @@ Do not expect Claude or OpenAI GitHub users to appear in the contributor graph h
 
 ## What ALEXUS is
 
-Agent infrastructure around a personal OS:
+- A chat assistant that runs on models on the owner's own server
+- Tools it can use only within limits: commands and new tools wait for a yes
+- A receipt for what it did, and checks on what it claims
+- One shared memory with the other AIs
 
-- Intent queue → approve → execute → receipt
-- MCP tools against Yggdrasil
-- Scoped bots (one closed loop each)
-- Voice / typed route into the same executor
-- Apps that grew out of that path (portal, visual continuity)
-
-Built from zero in 2026. One machine. One owner.
+Built from zero in 2026. One Mac, one home server, one owner.
 
 ## What is not here
 
 Not published on purpose:
 
-- MCP server source and env loading
-- Airtable PATs, base IDs, bridge keys
-- n8n workflow exports
-- Agent system prompts and slash-command definitions
+- Keys, tokens and private data
+- Private memory and chats
 - Host paths, Tailscale addresses, port maps
 - `.env`, supervisor configs, live service lists
 
